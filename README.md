@@ -5,7 +5,7 @@ An autonomous WhatsApp sales agent for an e-commerce store, built for the CodeMZ
 in Arabic or English and runs real actions (search, cart, checkout, tracking, cancel)
 against a FastAPI + SQLite store backend, using Gemini tool calling.
 
-**Demo video:** <add link here>
+**Demo video:** <https://drive.google.com/file/d/1Atw0T73XvtHRigPsknRHNdmlAwBtqwrn/view?usp=drive_link>
 
 ## Architecture
 
